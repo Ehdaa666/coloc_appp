@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "231138537690",
+    "project_id": "colocapp-43b73",
+    "storage_bucket": "colocapp-43b73.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:231138537690:android:8fb130c79d1a00c578b5e3",
+        "android_client_info": {
+          "package_name": "com.example.coloc_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3pHkMDKWqEqUeCrG3dSt_w_vGSXv6pA8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
